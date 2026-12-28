@@ -72,11 +72,11 @@ class Moitors{
 
                 const summary = await this.page.locator("#orderModal")
                 await summary.getByText("Name:").fill("Akhil")
-                await summary.getByText("Country:").fill("Akhil")
-                await summary.getByText("City:").fill("Akhil")
-                await summary.getByText("Credit card:").fill("Akhil")
-                await summary.getByText("Month:").fill("Akhil")
-                await summary.getByText("Year:").fill("Akhil")
+                await summary.getByText("Country:").fill("India")
+                await summary.getByText("City:").fill("Kochi")
+                await summary.getByText("Credit card:").fill("123456")
+                await summary.getByText("Month:").fill("12")
+                await summary.getByText("Year:").fill("2027")
                 await summary.getByRole("button",{name:"Purchase"}).click()
 
                  const sucess = await this.page.locator(".sweet-alert.showSweetAlert.visible")
