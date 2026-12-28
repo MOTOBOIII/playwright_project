@@ -17,12 +17,12 @@ class LoginInValidUserPass{
                 await this.login.click()
                 //await expect(this.modal).toBeVisible()
 
-                await this.uname.fill("user2323")
-                await this.password.fill("user2323")
+                await this.uname.fill("userdemo2525")
+                await this.password.fill("userdemo2564")
                 const dialogPromise = this.page.waitForEvent('dialog')
                 await this.loginBtn.click()
                 const dialog = await dialogPromise
-                expect(await dialog.message()).toBe("Wrong password.")
+                expect(await dialog.message()).toBe("User does not exist.")
                 await dialog.accept()
     }
 
